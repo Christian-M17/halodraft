@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo 4v4 Draft - Campeonato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="arena-header">
+            <h2 id="nome-fase">Oitavas de Final</h2>
+            <p style="color: #9ca3af; font-size: 0.9rem;">Série Melhor de 5 (MD5)</p>
+        </div>
+
+        <div class="placar-md5">
+            <div style="text-align: right; width: 40%;">
+                <div id="nome-meu-time">Seu Time</div>
+                <div id="placar-meu" style="color: #38bdf8; font-size: 2rem;">0</div>
+            </div>
+            <div class="vs">VS</div>
+            <div style="text-align: left; width: 40%;">
+                <div id="nome-adversario">Adversário</div>
+                <div id="placar-adv" style="color: #f43f5e; font-size: 2rem;">0</div>
+            </div>
+        </div>
+
+        <div class="console-simulacao" id="console-logs">
+            <div class="log-linha">Aguardando início da série...</div>
+        </div>
+
+        <button id="btn-acao-arena" class="btn-principal" onclick="gerenciarBotaoArena()">Iniciar Partida 💥</button>
+    </div>
+
+    <script src="app.js"></script>
+    <script>window.onload = carregarArena;</script>
+</body>
+</html>

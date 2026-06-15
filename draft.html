@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Halo 4v4 Draft - Montar Time</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="game-container">
         <h2 style="text-align: center; margin-bottom: 5px;">Monte seu Quarteto</h2>
         <p class="descricao" id="instrucao-acao">Selecione um jogador abaixo e depois clique no quadrado correspondente à sua função</p>
-        
+
         <div class="grid-slots">
             <div class="slot-jogador" id="slot-1" onclick="clicarNoSlot(1)">
                 <span class="role-exigida">IGL</span>
@@ -31,11 +33,17 @@
         </div>
 
         <div class="info-box" id="info-time-sorteado">Sorteando primeira equipe...</div>
-        
+
+        <button id="btn-reroll" onclick="executarReroll()">
+            Refazer Sorteio (1 restante) 🔄
+        </button>
+
         <div class="grid-opcoes" id="container-opcoes"></div>
+
     </div>
 
     <script src="app.js"></script>
     <script>window.onload = iniciarDraft;</script>
 </body>
+
 </html>

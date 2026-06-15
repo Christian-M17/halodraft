@@ -4,7 +4,7 @@ const TIMES_COMPETITIVOS = [
     nome: "Bad Team(2024-2025)", 
     jogadores: [
       { nome: "Operative", overall: 99, roles: ["Star Player", "IGL"] }, 
-      { nome: "Its Lbueno", overall: 96, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "Its Lbueno", overall: 95, roles: ["Pontuador", "Star Player"] }, 
       { nome: "Iasek", overall: 88, roles: ["IGL", "Pontuador"] }, 
       { nome: "MasterM1713", overall: 89, roles: ["Coringa"] }
     ] 
@@ -13,7 +13,7 @@ const TIMES_COMPETITIVOS = [
     nome: "Original Names(2023)", 
     jogadores: [
       { nome: "Rael", overall: 85, roles: ["IGL"] }, 
-      { nome: "ImScharf", overall: 99, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "ImScharf", overall: 95, roles: ["Pontuador", "Star Player"] }, 
       { nome: "Brunoedu10", overall: 84, roles: ["Pontuador"] }, 
       { nome: "PedroHege", overall: 91, roles: ["Coringa"] }
     ] 
@@ -22,16 +22,16 @@ const TIMES_COMPETITIVOS = [
     nome: "Bad Team(2026)", 
     jogadores: [
       { nome: "Operative", overall: 95, roles: ["Star Player", "IGL"] }, 
-      { nome: "FelpolaoFelps", overall: 82, roles: ["Pontuador"] }, 
-      { nome: "Iasek", overall: 86, roles: ["IGL", "Pontuador"] }, 
-      { nome: "MasterM1713", overall: 86, roles: ["Coringa"] }
+      { nome: "FelpolaoFelps", overall: 75, roles: ["Pontuador"] }, 
+      { nome: "Iasek", overall: 84, roles: ["IGL", "Pontuador"] }, 
+      { nome: "MasterM1713", overall: 87, roles: ["Coringa"] }
     ] 
   },
   { 
     nome: "Limão Puto(2024)", 
     jogadores: [
-      { nome: "Her7z", overall: 89, roles: ["Coringa"] }, 
-      { nome: "ImScharf", overall: 90, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "Her7z", overall: 90, roles: ["Coringa"] }, 
+      { nome: "ImScharf", overall: 89, roles: ["Pontuador", "Star Player"] }, 
       { nome: "Dud3", overall: 84, roles: ["IGL", "Pontuador"] }, 
       { nome: "MasterM1713", overall: 92, roles: ["Star Player", "Pontuador"] }
     ] 
@@ -39,25 +39,25 @@ const TIMES_COMPETITIVOS = [
   { 
     nome: "HsK(2021)", 
     jogadores: [
-      { nome: "Grilo", overall: 98, roles: ["Star Player"] }, 
+      { nome: "Grilo", overall: 97, roles: ["Star Player"] }, 
       { nome: "Breicks", overall: 90, roles: ["Pontuador", "Star Player"] }, 
-      { nome: "Dud3", overall: 93, roles: ["IGL", "Pontuador"] }, 
-      { nome: "King", overall: 92, roles: ["Coringa"] }
+      { nome: "Dud3", overall: 92, roles: ["IGL", "Pontuador"] }, 
+      { nome: "King", overall: 90, roles: ["Coringa"] }
     ] 
   },
   { 
     nome: "GCM(2017)", 
     jogadores: [
-      { nome: "Grilo", overall: 98, roles: ["Star Player"] }, 
+      { nome: "Grilo", overall: 93, roles: ["Star Player"] }, 
       { nome: "Shinigami", overall: 87, roles: ["Pontuador", "Star Player"] }, 
-      { nome: "Dud3", overall: 94, roles: ["IGL", "Pontuador"] }, 
-      { nome: "Kaifer", overall: 88, roles: ["Coringa"] }
+      { nome: "Dud3", overall: 88, roles: ["IGL", "Pontuador"] }, 
+      { nome: "Kaifer", overall: 86, roles: ["Coringa"] }
     ] 
   },
   { 
     nome: "HsK(2022)", 
     jogadores: [
-      { nome: "Grilo", overall: 97, roles: ["Star Player"] }, 
+      { nome: "Grilo", overall: 99, roles: ["Star Player"] }, 
       { nome: "Breicks", overall: 92, roles: ["Pontuador", "Star Player"] }, 
       { nome: "Twisty", overall: 95, roles: ["IGL", "Star Player"] }, 
       { nome: "King", overall: 88, roles: ["Coringa"] }
@@ -66,9 +66,9 @@ const TIMES_COMPETITIVOS = [
   { 
     nome: "Avalanche(2018)", 
     jogadores: [
-      { nome: "Grilo", overall: 99, roles: ["Star Player"] }, 
-      { nome: "Breicks", overall: 94, roles: ["Pontuador", "Star Player"] }, 
-      { nome: "Twisty", overall: 97, roles: ["IGL", "Star Player"] }, 
+      { nome: "Grilo", overall: 94, roles: ["Star Player"] }, 
+      { nome: "Breicks", overall: 91, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "Twisty", overall: 96, roles: ["IGL", "Star Player"] }, 
       { nome: "Sanart", overall: 88, roles: ["Coringa"] }
     ] 
   },
@@ -85,27 +85,27 @@ const TIMES_COMPETITIVOS = [
     nome: "GG Team(2016)", 
     jogadores: [
       { nome: "Kito", overall: 86, roles: ["Pontuador"] }, 
-      { nome: "Federaa", overall: 90, roles: ["Pontuador", "Star Player"] }, 
-      { nome: "Insane Fps", overall: 98, roles: ["IGL", "Star Player"] }, 
-      { nome: "Exorcista", overall: 91, roles: ["Coringa"] }
+      { nome: "Federaa", overall: 87, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "Insane Fps", overall: 93, roles: ["IGL", "Star Player"] }, 
+      { nome: "Exorcista", overall: 90, roles: ["Coringa"] }
     ] 
   },
   { 
     nome: "Black Lotus(2016)", 
     jogadores: [
-      { nome: "Esmagador", overall: 82, roles: ["Star Player"] }, 
-      { nome: "Fernandes", overall: 81, roles: ["IGL", "Star Player"] }, 
-      { nome: "Dark Camus", overall: 89, roles: ["Pontuador", "Star Player"] }, 
-      { nome: "Alexbox", overall: 80, roles: ["Coringa"] }
+      { nome: "Esmagador", overall: 76, roles: ["Star Player"] }, 
+      { nome: "Fernandes", overall: 77, roles: ["IGL", "Star Player"] }, 
+      { nome: "Dark Camus", overall: 80, roles: ["Pontuador", "Star Player"] }, 
+      { nome: "Alexbox", overall: 75, roles: ["Coringa"] }
     ] 
   },
   { 
     nome: "Team Lixo(2023)", 
     jogadores: [
-      { nome: "PedroHege", overall: 89, roles: ["Coringa"] }, 
-      { nome: "Dud3", overall: 90, roles: ["IGL", "Star Player"] }, 
-      { nome: "Grilo", overall: 97, roles: ["Star Player"] }, 
-      { nome: "Her7z", overall: 92, roles: ["IGL", "Star Player"] }
+      { nome: "PedroHege", overall: 85, roles: ["Coringa"] }, 
+      { nome: "Dud3", overall: 87, roles: ["IGL", "Star Player"] }, 
+      { nome: "Grilo", overall: 94, roles: ["Star Player"] }, 
+      { nome: "Her7z", overall: 88, roles: ["IGL", "Star Player"] }
     ] 
   }
 ];
@@ -126,6 +126,7 @@ let jogadorSelecionadoNoMomento = null;
 let slotsOcupados = {};
 let timeSorteadoRodada = null;
 let timesSorteadosNoDraft = []; 
+let rerollsRestantes = 1;
 
 // Estados Globais da Arena
 let faseAtualIndex = 0;
@@ -142,6 +143,7 @@ let mapaAtualIndex = 0;
 function iniciarDraft() {
     localStorage.clear();
     timesSorteadosNoDraft = [];
+    rerollsRestantes = 1;
     proximoGiroDraft();
 }
 
@@ -169,13 +171,16 @@ function proximoGiroDraft() {
     timeSorteadoRodada = timeCandidato;
     timesSorteadosNoDraft.push(timeSorteadoRodada.nome);
 
+    renderizelPainelDraft();
+}
+
+function renderizelPainelDraft() {
     document.getElementById("info-time-sorteado").innerHTML = `Time Sorteado: <strong>${timeSorteadoRodada.nome}</strong>`;
     
     const container = document.getElementById("container-opcoes");
     container.innerHTML = "";
     jogadorSelecionadoNoMomento = null;
     
-    // Reseta instrução para o padrão azul
     mostrarMensagemPainel("Selecione um jogador abaixo e depois clique no quadrado correspondente à sua função", "#9ca3af");
 
     timeSorteadoRodada.jogadores.forEach((jog, i) => {
@@ -192,6 +197,39 @@ function proximoGiroDraft() {
         card.onclick = () => selecionarCard(jog, `card-${i}`);
         container.appendChild(card);
     });
+
+    const btnReroll = document.getElementById("btn-reroll");
+    if (btnReroll) {
+        if (rerollsRestantes <= 0) {
+            btnReroll.innerText = "Refazer Sorteio (0 restantes)";
+            btnReroll.disabled = true;
+        } else {
+            btnReroll.innerText = "Refazer Sorteio (1 restante) 🔄";
+            btnReroll.disabled = false;
+        }
+    }
+}
+
+function executarReroll() {
+    if (rerollsRestantes <= 0) return;
+
+    if (timesSorteadosNoDraft.length === TIMES_COMPETITIVOS.length) {
+        timesSorteadosNoDraft = [];
+    }
+
+    let indiceAleatorio;
+    let timeCandidato;
+    do {
+        indiceAleatorio = Math.floor(Math.random() * TIMES_COMPETITIVOS.length);
+        timeCandidato = TIMES_COMPETITIVOS[indiceAleatorio];
+    } while (timesSorteadosNoDraft.includes(timeCandidato.nome));
+
+    timeSorteadoRodada = timeCandidato;
+    timesSorteadosNoDraft.push(timeSorteadoRodada.nome);
+
+    rerollsRestantes--;
+    renderizelPainelDraft();
+    mostrarMensagemPainel("Sorteio refeito com sucesso! Escolha o seu jogador.", "#eab308");
 }
 
 function selecionarCard(jogador, cardId) {
@@ -207,7 +245,6 @@ function clicarNoSlot(numeroSlot) {
     if (!jogadorSelecionadoNoMomento) return;
     if (slotsOcupados[numeroSlot]) return; 
 
-    // NOVO: Validação para impedir jogadores duplicados por Nome
     const jaExisteNomeOcupado = Object.values(slotsOcupados).some(
         jog => jog.nome.toLowerCase() === jogadorSelecionadoNoMomento.nome.toLowerCase()
     );
@@ -228,7 +265,6 @@ function clicarNoSlot(numeroSlot) {
         return;
     }
 
-    // Se passar nas duas validações, insere o jogador no slot
     slotsOcupados[numeroSlot] = { ...jogadorSelecionadoNoMomento, timeOrigem: timeSorteadoRodada.nome };
     
     const divSlot = document.getElementById(`slot-${numeroSlot}`);
@@ -242,7 +278,7 @@ function clicarNoSlot(numeroSlot) {
     proximoGiroDraft();
 }
 
-// Auxiliar para gerenciar as instruções e os avisos de erro diretamente na página
+// CORRIGIDO: Removida a validação fantasma antiga que causava erro no console e quebrava o script
 function mostrarMensagemPainel(texto, corTexto) {
     const elementoAcao = document.getElementById("instrucao-acao");
     if (elementoAcao) {
@@ -350,14 +386,37 @@ function checarResultadoSerie() {
         } else {
             document.getElementById("nome-fase").innerText = "🏆 CAMPEÃO! 🏆";
             consoleLogs.innerHTML += `<div class="log-linha">Parabéns! Seu time se tornou o grande campeão!</div>`;
+            
+            exibirElencoFinalNoLog(consoleLogs);
+
             btn.innerText = "Jogar Novamente 🔄";
             btn.onclick = () => { window.location.href = "index.html"; };
         }
     } else {
         document.getElementById("nome-fase").innerText = "❌ ELIMINADO ❌";
         consoleLogs.innerHTML += `<div class="log-linha" style="color:#f43f5e; font-weight:bold;">Fim de torneio. Você caiu nas ${FASES[faseAtualIndex]}.</div>`;
+        
+        exibirElencoFinalNoLog(consoleLogs);
+
         btn.innerText = "Voltar ao Menu Principal 🔄";
         btn.onclick = () => { window.location.href = "index.html"; };
     }
     consoleLogs.scrollTop = consoleLogs.scrollHeight;
+}
+
+function exibirElencoFinalNoLog(targetConsole) {
+    const dados = localStorage.getItem("meuTimeDraft");
+    if (!dados) return;
+    
+    const meuTime = JSON.parse(dados);
+    
+    targetConsole.innerHTML += `<div class="log-linha" style="color:#38bdf8; margin-top:15px; font-weight:bold; border-top: 1px dashed #1f2937; padding-top: 10px;">📋 SEU QUARTETO FINAL (OVR Médio: ${meuOverallMedio}):</div>`;
+    
+    meuTime.forEach((jog, index) => {
+        targetConsole.innerHTML += `
+            <div class="log-linha" style="color:#cbd5e1; font-size:0.85rem; padding-left: 10px;">
+                Slot ${index + 1}: <strong>${jog.nome}</strong> (OVR: ${jog.overall}) - Origem: ${jog.timeOrigem}
+            </div>
+        `;
+    });
 }

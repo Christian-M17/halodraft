@@ -191,3 +191,43 @@ h1 {
     color: #9ca3af;
     margin-top: 4px;
 }
+
+/* --- ESTILIZAÇÃO DO BOTÃO DE REROLL --- */
+#btn-reroll {
+    width: 100%;
+    margin: 0 0 20px 0; /* Espaçamento para não colar nos cards de baixo */
+    background: #d97706; /* Laranja/Âmbar tático moderno */
+    color: #ffffff;
+    border: 1px solid #f59e0b;
+    padding: 12px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px -1px cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* Efeito quando passa o mouse (Disponível) */
+#btn-reroll:hover:not(:disabled) {
+    background: #b45309;
+    border-color: #d97706;
+    transform: translateY(-1px);
+    box-shadow: 0 0 12px rgba(217, 119, 6, 0.4); /* Brilho neon suave */
+}
+
+/* Efeito ao clicar (Feedback de clique) */
+#btn-reroll:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+/* Quando o Reroll já foi usado (Estado Desativado) */
+#btn-reroll:disabled {
+    background: #1f2937 !important; /* Cinza escuro fosco */
+    color: #4b5563 !important;      /* Texto apagado */
+    border: 1px solid #374151 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+    box-shadow: none !important;
+    opacity: 0.6;
+}
